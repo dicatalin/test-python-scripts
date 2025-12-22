@@ -1,4 +1,4 @@
-# calculator.py
+
 
 def calculeaza_tva(pret, procent_tva=19):
     """Calculează valoarea TVA pentru un preț dat."""
@@ -11,7 +11,7 @@ def pret_total(pret, procent_tva=19):
     tva = calculeaza_tva(pret, procent_tva)
     return pret + tva
 
-pret=90
+pret=78
 
 tva=calculeaza_tva(pret)
 print(tva)
